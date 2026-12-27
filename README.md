@@ -24,6 +24,7 @@ Concepts Learned:
 - Supervised Machine Learning
 - Classification
 - Model prediction
+- 
 
 Skills
 
@@ -34,3 +35,10 @@ Skills
 Goal
 
 To improve my practical AI/ML skills by building projects and learning new technologies.
+
+## Sample Output
+
+Predicted Performance: High
+
+The model successfully predicts a student's performance
+based on study hours and attendance.
